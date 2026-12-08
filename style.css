@@ -227,6 +227,15 @@ h1 em, h2 em { color: var(--electric); font-style: normal; }
 .cinema-ticket span { font: 700 clamp(1.4rem, 4vw, 2.3rem)/.9 var(--sans); letter-spacing: -.07em; }
 .cinema-ticket i { display: grid; place-items: center; width: 58px; aspect-ratio: 1; border: 1px dashed rgba(248,243,255,.48); border-radius: 50%; color: var(--accent); font-size: 1.5rem; font-style: normal; }
 .cinema-caption { position: absolute; right: 1rem; bottom: 1rem; left: 1rem; padding-top: .6rem; border-top: 1px solid rgba(248,243,255,.22); color: rgba(248,243,255,.68); font: 500 .52rem var(--mono); letter-spacing: .04em; }
+.visual-reel { background: radial-gradient(ellipse at 15% 90%, rgba(226,104,87,.25), transparent 40%), linear-gradient(135deg, #171b2c, #25223d 62%, #392849); color: #f7f3fa; }
+.reel-label { position: absolute; top: 1rem; left: 1rem; color: rgba(247,243,250,.68); font: 500 .58rem var(--mono); letter-spacing: .08em; }
+.reel-poster { position: absolute; top: 27%; width: 23%; height: 53%; border: 1px solid rgba(247,243,250,.32); border-radius: 7px; box-shadow: 0 12px 25px rgba(0,0,0,.28); }
+.reel-poster-one { left: 8%; transform: rotate(-9deg); background: linear-gradient(155deg, #e9a26d, #9a4c5c 52%, #362b50); }
+.reel-poster-two { left: 19%; transform: rotate(2deg); background: linear-gradient(145deg, #b1d4bc, #4a7979 48%, #253248); }
+.reel-poster-three { left: 30%; transform: rotate(10deg); background: linear-gradient(150deg, #e7cf88, #ce755b 48%, #60445f); }
+.reel-title { position: absolute; top: 37%; right: 7%; font-size: clamp(1.7rem, 4vw, 3rem); font-weight: 700; letter-spacing: -.09em; line-height: .9; text-align: right; }
+.reel-title em { color: #f2ad83; font-style: normal; }
+.reel-caption { position: absolute; right: 1rem; bottom: 1rem; left: 1rem; padding-top: .6rem; border-top: 1px solid rgba(247,243,250,.2); color: rgba(247,243,250,.64); font: 500 .52rem var(--mono); letter-spacing: .05em; }
 .coach-label { position: absolute; top: 1rem; left: 1rem; color: rgba(248,250,252,.68); font: 500 .58rem var(--mono); letter-spacing: .08em; }
 .coach-orbit { position: absolute; top: 20%; left: 12%; width: 42%; aspect-ratio: 1; border: 1px solid rgba(115,155,255,.6); border-radius: 50%; box-shadow: 0 0 0 16px rgba(115,155,255,.08), 0 0 0 32px rgba(99,241,187,.05), inset 0 0 38px rgba(99,241,187,.12); }
 .coach-orbit::before, .coach-orbit::after { content: ''; position: absolute; inset: 22%; border: 1px solid rgba(99,241,187,.65); border-radius: 50%; }
