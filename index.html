@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Htet Lin Kyaw — Frontend developer and Computer Science student in Myanmar, building responsive and user-friendly web experiences." />
+    <meta name="theme-color" content="#0b0f19" />
+    <title>Htet Lin Kyaw — Frontend Developer</title>
+
+    <!-- Inter keeps the interface crisp; JetBrains Mono adds a technical signature. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      // Prevent a light-mode flash before the stylesheet paints.
+      (() => {
+        const savedTheme = localStorage.getItem('portfolio-theme');
+        const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+        document.documentElement.dataset.theme = savedTheme || (prefersLight ? 'light' : 'dark');
+      })();
+    </script>
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="nav-shell container">
+        <a class="brand" href="#top" aria-label="Htet Lin Kyaw home">
+          <span class="brand-mark" aria-hidden="true">HK<span>.</span></span>
+          <span class="brand-copy">
+            <strong>Htet Lin Kyaw</strong>
+            <small>frontend development / Myanmar</small>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+          <span></span><span></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+          <a class="nav-link is-active" href="#projects">Projects</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#contact">Contact</a>
+          <button class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
+            <span class="theme-icon theme-icon-sun" aria-hidden="true">☼</span>
+            <span class="theme-icon theme-icon-moon" aria-hidden="true">◐</span>
+            <span class="theme-toggle-label">Theme</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section-pad" id="top" aria-labelledby="hero-title">
+        <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+        <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Computer Science student · Yangon, Myanmar</p>
+            <h1 id="hero-title">Interfaces with<br /><em>intention.</em></h1>
+            <p class="hero-intro">I'm <strong>Htet Lin Kyaw</strong>, a frontend developer and Computer Science student graduating in 2027. I build responsive, user-friendly interfaces with HTML, CSS, JavaScript, and Flutter, bringing ideas to life through thoughtful design and code.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects">View projects <span aria-hidden="true">↗</span></a>
+              <a class="button button-secondary" href="#contact">Contact me <span aria-hidden="true">↘</span></a>
+            </div>
+            <div class="social-row" aria-label="Social links">
+              <a class="social-link" href="https://github.com/htetlinkyaw67" target="_blank" rel="noreferrer" aria-label="Htet Lin Kyaw on GitHub">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 .7a11.3 11.3 0 0 0-3.58 22.02c.57.1.78-.25.78-.55v-2.14c-3.18.69-3.85-1.34-3.85-1.34-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.54-.29-5.2-1.27-5.2-5.65 0-1.25.45-2.27 1.18-3.07-.12-.29-.51-1.45.11-3.03 0 0 .96-.31 3.13 1.17a10.9 10.9 0 0 1 5.7 0c2.17-1.48 3.12-1.17 3.12-1.17.62 1.58.23 2.74.12 3.03.73.8 1.17 1.82 1.17 3.07 0 4.39-2.67 5.35-5.21 5.64.41.36.78 1.08.78 2.18v3.23c0 .31.2.66.79.55A11.3 11.3 0 0 0 12 .7Z" /></svg>
+                <span>GitHub</span>
+              </a>
+              <a class="social-link" href="https://www.linkedin.com/in/htet-lin-kyaw-51747b366" target="_blank" rel="noreferrer" aria-label="Htet Lin Kyaw on LinkedIn">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5.1 3.25A2.25 2.25 0 1 1 .6 3.25a2.25 2.25 0 0 1 4.5 0ZM.9 7.35h4.2V20H.9V7.35ZM7.65 7.35h4.03v1.73h.06c.56-1.06 1.93-2.18 3.98-2.18 4.26 0 5.05 2.8 5.05 6.45V20h-4.2v-5.9c0-1.4-.02-3.2-1.95-3.2-1.96 0-2.26 1.53-2.26 3.1V20h-4.2V7.35Z" /></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a class="social-link" href="mailto:htetlinkyaw591@gmail.com" aria-label="Email Htet Lin Kyaw">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 5.25h17A1.5 1.5 0 0 1 22 6.75v10.5a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 17.25V6.75a1.5 1.5 0 0 1 1.5-1.5Zm0 2.2v.26l8.5 5.26 8.5-5.26v-.26h-17Zm17 2.86-7.92 4.9a1.1 1.1 0 0 1-1.16 0L3.5 10.31v6.94h17v-6.94Z" /></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal reveal-delay" aria-label="A visual summary of Htet Lin Kyaw's approach">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="signal-card signal-card-main">
+              <div class="signal-card-top"><span class="status-pip"></span><span>system / online</span><span class="signal-index">01—04</span></div>
+              <div class="signal-monogram">H<span>K</span></div>
+              <div class="signal-card-bottom"><span>Frontend / UI development</span><span>⌁</span></div>
+            </div>
+            <div class="floating-chip chip-top"><span class="chip-line"></span> clean code</div>
+            <div class="floating-chip chip-bottom">&lt; good / fast / kind &gt;</div>
+            <div class="visual-caption"><span class="caption-line"></span> Based in Yangon, Myanmar<br />Building for the web.</div>
+          </div>
+        </div>
+        <div class="scroll-cue" aria-hidden="true"><span>Scroll to explore</span><span class="scroll-line"></span></div>
+      </section>
+
+      <section class="projects section-pad" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">Selected work <span class="heading-number">01 / 04</span></p>
+              <h2 id="projects-title">A few things<br /><em>I've shaped.</em></h2>
+            </div>
+              <p class="section-note">Academic and internship projects built with teams, from student services and campus dining to AI-powered learning.</p>
+          </div>
+
+          <div class="filter-bar reveal" role="group" aria-label="Filter projects by category">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All <span>06</span></button>
+            <button class="filter-button" type="button" data-filter="web-apps" aria-pressed="false">Web projects <span>04</span></button>
+            <button class="filter-button" type="button" data-filter="mobile-apps" aria-pressed="false">Mobile app <span>01</span></button>
+            <button class="filter-button" type="button" data-filter="ai-projects" aria-pressed="false">AI project <span>01</span></button>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card project-card-large reveal" data-category="web-apps">
+              <div class="project-visual visual-registration" aria-hidden="true">
+                <div class="registration-top"><span class="registration-brand"><b>U</b> STUDENT SERVICES</span><span class="registration-status"><i></i> REGISTRATION OPEN</span></div>
+                <div class="registration-main">
+                  <div class="registration-copy"><span class="registration-kicker">STUDENT PORTAL</span><strong>Student<br /><em>registration.</em></strong><span>A clear, simple way to get started.</span></div>
+                  <div class="registration-panel"><div class="registration-panel-head"><span>STUDENT REGISTRATION</span><span>01 / 02</span></div><strong>Personal details</strong><div class="registration-field"><span>01</span><span>Full name</span><b>›</b></div><div class="registration-field"><span>02</span><span>Contact details</span><b>›</b></div><div class="registration-action">Submit registration <b>↗</b></div></div>
+                </div>
+                <div class="registration-footer"><span>STUDENT INFORMATION / REGISTRATION</span><span>UCS · THATON</span></div>
+              </div>
+              <div class="project-meta"><div><p class="project-kicker">Team project · Web app</p><h3>Student Registration System</h3></div><span class="project-number">01</span></div>
+              <p class="project-description">A responsive registration system designed and built with a team. I helped create user-friendly interfaces and improve the student registration workflow.</p>
+              <div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>MySQL</span></div>
+            </article>
+
+            <article class="project-card reveal reveal-delay" data-category="web-apps">
+              <div class="project-visual visual-food" aria-hidden="true">
+                <span class="food-label">FOOD / FROM EVERYWHERE</span><span class="food-orbit"></span><span class="food-title">Food<br /><em>Hub</em></span><span class="food-cuisines">BURMESE · THAI · CHINESE · MORE</span>
+              </div>
+              <div class="project-meta"><div><p class="project-kicker">Food ordering · Website</p><h3>Food Hub</h3></div><span class="project-number">02</span></div>
+              <p class="project-description">A food ordering website for browsing dishes and drinks across many categories, with cuisines including Burmese, Thai, Chinese, and more.</p>
+              <div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="project-links"><a href="https://github.com/htetlinkyaw67/Food-Hub" target="_blank" rel="noreferrer">View repository <span>↗</span></a></div>
+            </article>
+
+            <article class="project-card reveal" data-category="web-apps">
+              <div class="project-visual visual-cinema" aria-hidden="true">
+                <span class="cinema-label">CINEMA / TICKETS</span><span class="cinema-ticket"><span>ADMIT<br />ONE</span><i aria-hidden="true">✦</i></span><span class="cinema-caption">BOOK A SEAT · SKIP THE QUEUE</span>
+              </div>
+              <div class="project-meta"><div><p class="project-kicker">Web app · Java Servlet</p><h3>Online Movie Ticket Booking System</h3></div><span class="project-number">03</span></div>
+              <p class="project-description">A movie theater ticket booking system designed to let people book tickets ahead and reduce queues at the ticket counter.</p>
+              <div class="tag-row"><span>Java Servlet</span><span>Online booking</span></div>
+              <div class="project-links"><a href="https://github.com/htetlinkyaw67/Online-Movie-Ticket-Booking-System" target="_blank" rel="noreferrer">View repository <span>↗</span></a></div>
+            </article>
+
+            <article class="project-card reveal reveal-delay" data-category="mobile-apps">
+              <div class="project-visual visual-mono" aria-hidden="true">
+                <span class="mono-orb"></span><span class="mono-word">smart<br /><em>canteen</em></span><span class="mono-footer">order · pay · reserve <b aria-hidden="true">↗</b></span>
+              </div>
+              <div class="project-meta"><div><p class="project-kicker">Team project · Mobile app</p><h3>Smart Canteen</h3></div><span class="project-number">04</span></div>
+              <p class="project-description">Designed interfaces and developed frontend features for student, student affairs, and canteen shop modules, including food ordering, point payments, QR verification, and seat reservations.</p>
+              <div class="tag-row"><span>Flutter</span><span>Dart</span><span>Figma</span><span>MySQL</span></div>
+              <div class="project-links"><a href="https://github.com/htetlinkyaw67/smart_canteen_shop" target="_blank" rel="noreferrer">View repository <span>↗</span></a></div>
+            </article>
+
+            <article class="project-card project-card-wide reveal reveal-delay" data-category="web-apps">
+              <div class="project-visual visual-cinder" aria-hidden="true">
+                <span class="cinder-top">SAROAKKABAR <span>◌</span></span><span class="cinder-title">Read<br /><em>online.</em></span><span class="cinder-bottom"><span>03</span> a digital reading platform <span>↗</span></span>
+              </div>
+              <div class="project-meta"><div><p class="project-kicker">Team project · Web platform</p><h3>SarOakKabar</h3></div><span class="project-number">05</span></div>
+              <p class="project-description">A responsive digital reading platform for accessing books online. Collaborated with a team to create an accessible, user-friendly reading experience.</p>
+              <div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Figma</span></div>
+              <div class="project-links"><a href="https://github.com/htetlinkyaw67/SarOakKabar" target="_blank" rel="noreferrer">View repository <span>↗</span></a></div>
+            </article>
+
+            <article class="project-card reveal" data-category="ai-projects">
+              <div class="project-visual visual-coach" aria-hidden="true">
+                <span class="coach-label">AI / PRONUNCIATION</span><span class="coach-orbit"></span><span class="coach-title">Speak<br /><em>clearly.</em></span><span class="coach-caption">listen · practice · improve</span>
+              </div>
+              <div class="project-meta"><div><p class="project-kicker">Group project · AI course</p><h3>English Pronunciation Coach App</h3></div><span class="project-number">06</span></div>
+              <p class="project-description">A group project for an AI lecture featuring pronunciation practice, accent identification from speech, and practice with Burmese greeting phrases.</p>
+              <div class="tag-row"><span>Flutter</span><span>Dart</span><span>Python</span><span>Google Stitch · Design</span></div>
+              <div class="project-links"><a href="https://github.com/htetlinkyaw67/English-Pronunciation-Coach-App" target="_blank" rel="noreferrer">View repository <span>↗</span></a></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills section-pad" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div><p class="eyebrow">The toolkit <span class="heading-number">02 / 04</span></p><h2 id="skills-title">Built for the<br /><em>whole picture.</em></h2></div>
+            <p class="section-note">The best work lives at the intersection of strong systems, good questions, and a little visual curiosity.</p>
+          </div>
+          <div class="skill-grid">
+            <article class="skill-card reveal"><div class="skill-index">01</div><h3>Frontend</h3><p>Core technologies for building responsive web interfaces.</p><ul><li><span>01</span> HTML5</li><li><span>02</span> CSS3 / responsive design</li><li><span>03</span> JavaScript</li><li><span>04</span> Bootstrap</li></ul></article>
+            <article class="skill-card skill-card-featured reveal reveal-delay"><div class="skill-index">02</div><h3>App<br />& data</h3><p>Tools I have used to build project features and manage data.</p><ul><li><span>01</span> Flutter / Dart</li><li><span>02</span> SQL</li><li><span>03</span> MySQL</li><li><span>04</span> Git / GitHub</li></ul></article>
+            <article class="skill-card reveal reveal-delay-more"><div class="skill-index">03</div><h3>Design<br />& tools</h3><p>Design and productivity tools used across my projects.</p><ul><li><span>01</span> Figma</li><li><span>02</span> Canva</li><li><span>03</span> Affinity by Canva</li><li><span>04</span> Microsoft Office</li></ul></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-pad" id="about" aria-labelledby="about-title">
+        <div class="container about-layout">
+          <div class="about-statement reveal"><p class="eyebrow">A little context <span class="heading-number">03 / 04</span></p><h2 id="about-title">Learning by<br /><em>building.</em></h2><p class="about-large">I enjoy turning ideas into clear, responsive interfaces that are easy to use.</p></div>
+          <div class="about-copy reveal reveal-delay"><p>I'm studying for a Bachelor of Computer Science at the University of Computer Studies (Thaton), with graduation expected in 2027. My coursework and team projects have helped me grow my frontend development and UI/UX design skills.</p><p>I also work as a Software Development Intern at DAT (October–December 2026), developing and maintaining responsive web interfaces, working with MySQL data, and using Git and GitHub with the development team. I hold AWS Educate Foundational Course and EF SET English certificates. I speak Burmese fluently and English at an intermediate level.</p><div class="about-signature">HK<span>—</span> Htet Lin Kyaw</div></div>
+        </div>
+      </section>
+
+      <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-layout">
+          <div class="contact-intro reveal"><p class="eyebrow">Start a conversation <span class="heading-number">04 / 04</span></p><h2 id="contact-title">Let's build<br /><em>something useful.</em></h2><p>Interested in my projects or frontend development? Feel free to reach out by email or connect with me on GitHub and LinkedIn.</p><div class="email-block"><span class="email-label">Email</span><a href="mailto:htetlinkyaw591@gmail.com">htetlinkyaw591@gmail.com</a><button class="copy-button" type="button" data-copy-email="htetlinkyaw591@gmail.com">Copy email <span aria-hidden="true">▣</span></button></div></div>
+          <form class="contact-form reveal reveal-delay" data-recipient="htetlinkyaw591@gmail.com" novalidate>
+            <div class="form-row"><div class="field"><label for="name">Your name <span>*</span></label><input id="name" name="name" type="text" autocomplete="name" placeholder="Jane Smith" required /><small class="field-error" data-error-for="name"></small></div><div class="field"><label for="email">Email address <span>*</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="jane@studio.com" required /><small class="field-error" data-error-for="email"></small></div></div>
+            <div class="field"><label for="message">What are you thinking about? <span>*</span></label><textarea id="message" name="message" rows="5" placeholder="A new product, a site refresh, a tricky interface..." required></textarea><small class="field-error" data-error-for="message"></small></div>
+            <button class="button button-primary submit-button" type="submit">Continue to email <span aria-hidden="true">↗</span></button><p class="form-status" role="status" aria-live="polite">Submitting opens your email app so you can review and send the message.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">HK<span>.</span></span><span class="brand-copy"><strong>Htet Lin Kyaw</strong><small>frontend development / Myanmar</small></span></a><p>Designed and built with HTML, CSS, and JavaScript.</p><p class="footer-meta">© <span id="current-year">2026</span> / Htet Lin Kyaw</p></div>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite" aria-hidden="true"><span class="toast-check">✓</span><span class="toast-message">Email copied to clipboard</span></div>
+  </body>
+</html>
